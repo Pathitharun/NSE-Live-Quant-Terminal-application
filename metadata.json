@@ -1,0 +1,6 @@
+{
+  "name": "NSE Live Quant Terminal",
+  "description": "NSE quantitative terminal with daily OHLC snapshots, option chain Greeks, GEX, FII/DII flows, 24-factor audit, and native charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
